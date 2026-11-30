@@ -137,13 +137,13 @@ Al completar el curso, habrás construido:
 
 ¿Encontraste un error o tienes una sugerencia? ¡Nos encantaría saberlo!
 
-1. Abre un [Issue](../../issues) para reportar problemas
-2. Envía un [Pull Request](../../pulls) con mejoras
-3. Comparte tu experiencia en [Discussions](../../discussions)
+1. Abre un [Issue](https://github.com/chochy2001/KotlinCourse/issues) para reportar problemas
+2. Envía un [Pull Request](https://github.com/chochy2001/KotlinCourse/pulls) con mejoras
+3. Comparte tu experiencia en [Discussions](https://github.com/chochy2001/KotlinCourse/discussions)
 
 ## 📝 Licencia
 
-Este proyecto está bajo la licencia MIT - ver el archivo [LICENSE](LICENSE) para más detalles.
+Este proyecto está bajo la licencia MIT.
 
 ---
 
